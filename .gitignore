@@ -1,0 +1,13 @@
+# dependencies
+node_modules/
+
+# env
+.env
+
+# output file
+output/
+*.xls
+*.xlsx
+
+# logs
+npm-debug.log*
